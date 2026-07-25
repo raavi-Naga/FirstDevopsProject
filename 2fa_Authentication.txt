@@ -2,3 +2,4 @@ Require Authentication
 OTP
 What's app Integration/telegram integration
 mail otp
+Phone
